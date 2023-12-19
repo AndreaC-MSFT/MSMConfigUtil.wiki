@@ -1,4 +1,3 @@
-# MSMConfigUtil
 ## What it is
 MSMConfigUtil is a command line utility that enables manual and automated transfer of Microsoft Sustainability Manager configuration items between environments.
 Currently, only Calculation Models are supported.
