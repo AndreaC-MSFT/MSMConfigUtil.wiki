@@ -22,6 +22,9 @@ This is not an official tool and it is not officially supported.
     ```bash
     ./MSMConfigUtil migrate-calculation-models --help
     ```
+
+You can access the source code and releases [here](https://github.com/AndreaC-MSFT/MSMConfigUtil).
+
 ### Usage examples
 The following example copies a calculation model with name _My calculation model_ from `environment-A.crm.dynamics.com` to `environment-B.crm.dynamics.com`.
 ```bash
